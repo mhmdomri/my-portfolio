@@ -1,0 +1,149 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mohammed is a college student who passed the CCNA exam and is building projects in computer networking, web development, and cybersecurity.">
+    <link rel="stylesheet" href="styles.css">
+    <title>Mohammed | Networking &amp; Web Development Portfolio</title>
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+        <div class="header-inner">
+            <h1>Mohammed</h1>
+            <nav role="navigation" aria-label="Main navigation">
+                <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="primary-navigation">
+                    <span aria-hidden="true">☰</span>
+                    <span class="visually-hidden">Open navigation menu</span>
+                </button>
+                <ul id="primary-navigation">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        <section id="about" class="about">
+            <h2>About Me</h2>
+            <p>I'm Mohammed, a college student studying web development and computer networking.</p>
+            <p>My most recent achievement is passing the CCNA exam, and I am building practical projects that combine programming, networking, and cybersecurity.</p>
+            <figure class="about-figure">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&amp;fit=crop&amp;w=1000&amp;q=80"
+                     alt="Learning and collaboration are central to my growth in web development and networking"
+                     loading="lazy"
+                     decoding="async">
+                <figcaption>Learning, collaborating, and building new skills.</figcaption>
+            </figure>
+        </section>
+
+        <section id="projects" class="projects">
+            <h2>Projects</h2>
+            <div class="project-filters" role="group" aria-label="Filter projects by category">
+                <button type="button" data-category="all" aria-pressed="true">All</button>
+                <button type="button" data-category="networking" aria-pressed="false">Networking</button>
+                <button type="button" data-category="web-development" aria-pressed="false">Web Development</button>
+                <button type="button" data-category="cybersecurity" aria-pressed="false">Cybersecurity</button>
+            </div>
+
+            <article class="project-card" data-category="networking">
+                <figure>
+                    <button type="button" class="lightbox-trigger">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+                             alt="Planning a secure network means connecting devices, services, and protection measures"
+                             loading="lazy"
+                             decoding="async">
+                    </button>
+                    <figcaption>Home network design and documentation</figcaption>
+                </figure>
+                <h3>Secure Home Network</h3>
+                <p>Designed a small office and home network with VLANs, DHCP, wireless access, and basic firewall rules. Includes topology diagrams and configuration notes.</p>
+            </article>
+
+            <article class="project-card" data-category="web-development">
+                <figure>
+                    <button type="button" class="lightbox-trigger">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+                             alt="Building web tools that help students stay on top of assignments and deadlines"
+                             loading="lazy"
+                             decoding="async">
+                    </button>
+                    <figcaption>Responsive web application</figcaption>
+                </figure>
+                <h3>Student Task Manager</h3>
+                <p>Created a responsive task-tracking website for organizing assignments and deadlines, with filtering, due-date labels, and local task storage.</p>
+            </article>
+
+            <article class="project-card" data-category="cybersecurity">
+                <figure>
+                    <button type="button" class="lightbox-trigger">
+                        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&amp;fit=crop&amp;w=900&amp;q=80"
+                             alt="Analyzing network traffic reveals how devices communicate and helps troubleshoot connectivity"
+                             loading="lazy"
+                             decoding="async">
+                    </button>
+                    <figcaption>Network troubleshooting exercise</figcaption>
+                </figure>
+                <h3>Packet Traffic Analyzer</h3>
+                <p>Captured and analyzed network traffic to identify DNS, HTTP, and TCP activity, document packet flows, and troubleshoot simulated connectivity issues.</p>
+            </article>
+        </section>
+
+        <section id="skills" class="skills">
+            <h2>Skills</h2>
+            <ul>
+                <li>HTML5 and Semantic HTML</li>
+                <li>CSS3 and Responsive Design</li>
+                <li>JavaScript</li>
+                <li>TCP/IP and Routing</li>
+                <li>Network Troubleshooting</li>
+                <li>VLANs and Subnetting</li>
+                <li>Git and GitHub</li>
+            </ul>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2 id="contact-heading">Contact Me</h2>
+            <p>Have a question or want to work together? Send me a message.</p>
+            <form action="/submit" method="post" aria-labelledby="contact-heading">
+                <div class="form-field">
+                    <label for="contact-name">Name</label>
+                    <input type="text" id="contact-name" name="name" autocomplete="name" maxlength="120" aria-describedby="contact-name-error" required>
+                    <span class="field-error" id="contact-name-error" aria-live="polite"></span>
+                </div>
+                <div class="form-field">
+                    <label for="contact-email">Email</label>
+                    <input type="email" id="contact-email" name="email" autocomplete="email" maxlength="254" aria-describedby="contact-email-error" required>
+                    <span class="field-error" id="contact-email-error" aria-live="polite"></span>
+                </div>
+                <div class="form-field">
+                    <label for="contact-subject">Subject</label>
+                    <input type="text" id="contact-subject" name="subject" maxlength="200" aria-describedby="contact-subject-error" required>
+                    <span class="field-error" id="contact-subject-error" aria-live="polite"></span>
+                </div>
+                <div class="form-field form-field-message">
+                    <label for="contact-message">Message</label>
+                    <textarea id="contact-message" name="message" rows="6" maxlength="5000" aria-describedby="contact-message-error" required></textarea>
+                    <span class="field-error" id="contact-message-error" aria-live="polite"></span>
+                </div>
+                <button type="submit">Send Message</button>
+            </form>
+            <p class="form-status" id="contact-status" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 MS Web Development</p>
+    </footer>
+    <dialog class="lightbox" aria-label="Project image preview">
+        <button type="button" class="lightbox-close" aria-label="Close image preview">&times;</button>
+        <img class="lightbox-image" alt="">
+        <p class="lightbox-caption"></p>
+    </dialog>
+    <script src="script.js"></script>
+</body>
+</html>
